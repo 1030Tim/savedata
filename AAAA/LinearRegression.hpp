@@ -10,9 +10,13 @@ double costfunction(double w, double x, double b, double label)
 }
 
 
-double gradient_descient()
-{
+// double gradient_descient()
+// {
     
-}
+// }
+
+
+double Label(int head_size, )
+
 
 #endif
